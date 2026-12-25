@@ -1,6 +1,6 @@
 # SOC Analyst Portfolio
 
-Hands-on security investigations by **Hesham**, aiming for a SOC L1 Analyst / Junior Incident Responder role.
+Hands-on security investigations by **Hisham Sayed**, aiming for a SOC L1 Analyst / Junior Incident Responder role.
 
 Each write-up shows how I work an alert: the questions I asked, the evidence I found, the queries I ran, and why I reached my verdict. All work uses public training labs and datasets. No real company data is used.
 
@@ -31,5 +31,5 @@ Splunk (SPL), Wireshark, MITRE ATT&CK Navigator, CyberChef, VirusTotal, abuse.ch
 
 ## Contact
 
-- LinkedIn: _add your link_
+- LinkedIn: [Hisham Sayed](https://www.linkedin.com/in/hisham-sayed-887b32149/)
 - GitHub: [HeshamCaesar001](https://github.com/HeshamCaesar001)
