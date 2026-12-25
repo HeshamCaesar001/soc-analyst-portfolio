@@ -1,0 +1,24 @@
+# Private study notes (write freely here, never pushed)
+notes/
+
+# Lab evidence files: may contain live malware or private data
+*.pcap
+*.pcapng
+*.eml
+*.msg
+*.zip
+*.7z
+*.rar
+*.exe
+*.dll
+*.doc
+*.docm
+*.xls
+*.xlsm
+*.iso
+*.lnk
+
+# OS and editor files
+.DS_Store
+*.swp
+.vscode/
