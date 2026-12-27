@@ -8,7 +8,7 @@ Each write-up shows how I work an alert: the questions I asked, the evidence I f
 
 | # | Investigation | Type | Skills shown | Status |
 |---|---|---|---|---|
-| 01 | [Phishing email triage](01-phishing-triage/) | Triage tickets | Email headers, SPF/DKIM/DMARC, URL and attachment analysis | In progress (2 of 4 done) |
+| 01 | [Phishing email triage](01-phishing-triage/) | Triage tickets | Email headers, SPF/DKIM/DMARC, URL and attachment analysis | In progress (3 of 4 done) |
 | 02 | [Malicious network traffic](02-pcap-triage/) | Triage ticket | Wireshark, DNS/HTTP analysis, IOC extraction | Planned |
 | 03 | [Simulated SOC case](03-case-triage/) | Triage ticket | Log analysis, timeline building, escalation | Planned |
 | 04 | [BOTS v3 incident report](04-bots-v3-incident-report/) | Full incident report | Splunk SPL, investigation, ATT&CK mapping, reporting | Planned |
