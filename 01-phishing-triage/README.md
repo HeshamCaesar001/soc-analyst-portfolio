@@ -4,7 +4,7 @@ Investigations of real phishing emails from the [Phishing Pot](https://github.co
 
 | Case | Lure | Technique focus | Status |
 |---|---|---|---|
-| A | Fake Coinbase API alert | Callback phishing (phone number, no link), look-alike Unicode sender | Planned |
+| A | [Fake Coinbase API alert](case-a-coinbase-callback/) | Callback phishing (phone number, no link), look-alike Unicode sender | Done |
 | B | "Your Cloud ID has been locked" | Link-based campaign, linking sibling emails, infrastructure pivoting | Planned |
 | C | [Fake Ledger 2FA reminder](case-c-ledger-2fa/) | Abuse of a legitimate support platform, brand and link mismatch | Done |
 | D | Fake Kraken "file available for review" | File-share lure, abuse of a third-party newsletter system, filter evasion | Planned |
