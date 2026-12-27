@@ -1,11 +1,11 @@
 # 01: Phishing Email Triage
 
-Investigations of real phishing emails: three from the [Phishing Pot](https://github.com/rf-peixoto/phishing_pot) honeypot collection, and one received in Egypt. Each case uses [`templates/triage-ticket.md`](../templates/triage-ticket.md).
+Investigations of real phishing emails: three emails from the [Phishing Pot](https://github.com/rf-peixoto/phishing_pot) honeypot collection, and one reported phishing link targeting the UAE. Each case uses [`templates/triage-ticket.md`](../templates/triage-ticket.md).
 
 | Case | Lure | Technique focus | Status |
 |---|---|---|---|
 | A | [Fake Coinbase API alert](case-a-coinbase-callback/) | Callback phishing (phone number, no link), look-alike Unicode sender | Done |
-| E | Real phishing email received in Egypt | Local lure (bank, delivery, telecom or government brand) | Planned |
+| E | Fake Emirates Post parcel-fee link (UAE) | Phishing URL investigation from public scan data: redirect chain, hosting, phishing-kit behavior | Planned |
 | C | [Fake Ledger 2FA reminder](case-c-ledger-2fa/) | Abuse of a legitimate support platform, brand and link mismatch | Done |
 | D | [Fake Kraken "tax document ready"](case-d-kraken-tax-document/) | Lure hidden in an image, abuse of a real estate marketing platform, redirect through click tracking | Done |
 
