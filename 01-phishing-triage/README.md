@@ -5,7 +5,7 @@ Investigations of real phishing emails: three emails from the [Phishing Pot](htt
 | Case | Lure | Technique focus | Status |
 |---|---|---|---|
 | A | [Fake Coinbase API alert](case-a-coinbase-callback/) | Callback phishing (phone number, no link), look-alike Unicode sender | Done |
-| E | Fake Emirates Post parcel-fee link (UAE) | Phishing URL investigation from public scan data: redirect chain, hosting, phishing-kit behavior | Planned |
+| E | [Fake Emirates Post delivery link (UAE)](case-e-emirates-post-link/) | Phishing URL investigation from public scan data: redirect chain, hosting, phishing-kit behavior | Done |
 | C | [Fake Ledger 2FA reminder](case-c-ledger-2fa/) | Abuse of a legitimate support platform, brand and link mismatch | Done |
 | D | [Fake Kraken "tax document ready"](case-d-kraken-tax-document/) | Lure hidden in an image, abuse of a real estate marketing platform, redirect through click tracking | Done |
 
